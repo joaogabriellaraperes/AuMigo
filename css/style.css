@@ -1,0 +1,495 @@
+ul {
+  list-style-type: none;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  background-color:rgb(169, 139, 203);
+}
+
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: rgb(118, 84, 154);
+}
+
+.menu{
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+body{
+  margin: 0;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(232, 221, 243);
+  height: 100vh;
+}
+
+.contentform{
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.dogEsquerda{
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  align-items: center;
+  height: 100vh;
+}
+
+.dogDireita{
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  align-items: center;
+  height: 100vh;
+}
+
+.dogs{
+  display: grid;
+  grid-template-columns: 3fr 3fr;
+  height: 100vh;
+}
+
+
+#cachorros{
+  width: 850px;
+  bottom: 15%;
+  position: relative;
+}
+
+
+#cachorrosPerfil{
+  width: 650px;
+  bottom: 25%;
+  position: relative;
+}
+
+#textinho{
+  position: absolute;
+  bottom: 50%;
+  left: 16%;
+  padding: 10px;
+  border-radius: 30px;
+  font-family: "Fredoka", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+  font-size: 25px;
+  color: rgb(118, 84, 154);
+}
+
+.adote{
+  font-family: "Fredoka", sans-serif;
+  font-size: 20px;
+  position: absolute;
+  color: rgb(232, 221, 243);
+  text-decoration: none;
+  bottom: 35%;
+  left: 18%;
+  background-color: rgba(73, 48, 107);
+  padding: 10px;
+  border-radius:50px;
+  width: 200px;
+  text-align: center;
+}
+
+.adotePerfil{
+  font-family: "Fredoka", sans-serif;
+  font-size: 20px;
+  position: absolute;
+  color: rgb(232, 221, 243);
+  text-decoration: none;
+  bottom: 20%;
+  left: 40%;
+  background-color: rgba(73, 48, 107);
+  padding: 10px;
+  border-radius:50px;
+  width: 200px;
+  text-align: center;
+}
+
+.adote:hover{
+  background-color: rgb(118, 84, 154);
+  padding: 17px;
+}
+
+#nomesite{
+  position: relative;
+  top: 5%;
+  border-radius: 30px;
+  font-family: "Fredoka", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 150px;
+  color: rgb(118, 84, 154);;
+  letter-spacing: 8px;
+}
+
+#nomeDoar{
+  position: relative;
+  bottom: 2%;
+  border-radius: 30px;
+  font-family: "Fredoka", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 150px;
+  color: rgb(118, 84, 154);;
+  letter-spacing: 8px;
+}
+
+#slogan1{
+  position: absolute;
+  top: 15%;
+  left: 15%;
+  padding: 10px;
+  border-radius: 30px;
+  font-family: "Fredoka", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 60px;
+  color: rgb(118, 84, 154);
+}
+
+#perfil{
+  position: absolute;
+  top: 10%;
+  left: 15%;
+  padding: 10px;
+  border-radius: 30px;
+  font-family: "Fredoka", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 80px;
+  color: rgb(118, 84, 154);
+}
+
+#nomePerfil{
+  position: absolute;
+  bottom: 60%;
+  left: 15%;
+  padding: 10px;
+  border-radius: 30px;
+  font-family: "Fredoka", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 30px;
+  color: rgb(118, 84, 154);
+}
+
+#slogan2{
+  position: absolute;
+  top: 23%;
+  left: 15%;
+  padding: 10px;
+  border-radius: 30px;
+  font-family: "Fredoka", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 60px;
+  color: rgb(118, 84, 154);
+}
+
+.formdireita{
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  margin: 94px;
+  gap: 50px;
+}
+
+.formesquerda{
+  background-color: rgb(118, 84, 154);
+}
+
+.grupoinput{
+  position: relative;
+  left: 20%;
+  top: 15%;
+  width: 20%;
+}
+
+.tag{
+  font-family: "Fredoka", sans-serif;
+}
+
+#formEnviar{
+  font-family: "Fredoka", sans-serif;
+  background-color: rgb(169, 139, 203);
+  height: 30px;
+  width: 400px;
+  border: 2px;
+}
+
+#formEnviar:hover{
+  font-family: "Fredoka", sans-serif;
+  background-color: rgb(118, 84, 154);
+  height: 30px;
+  width: 400px;
+  border: 2px;
+  cursor: pointer;
+}
+
+#formNome, #formTel, #formCPF, #formEmail, #formSenha, #formIdade, #formRaca, #formNomedog, select{
+  font-family: "Fredoka", sans-serif;
+  background-color: rgb(169, 139, 203);
+  height: 30px;
+  width: 400px;
+  border: 2px;
+}
+
+#formCriar{
+  font-family: "Fredoka", sans-serif;
+  background-color: rgb(169, 139, 203);
+  height: 30px;
+  width: 200px;
+  border: 2px;
+}
+
+#formCriar:hover{
+  font-family: "Fredoka", sans-serif;
+  background-color: rgb(118, 84, 154);
+  height: 30px;
+  width: 400px;
+  border: 2px;
+  cursor: pointer;
+}
+
+.teste{
+  display: grid;
+  grid-template-columns: 3fr 6fr;
+  height: 100vh;
+  background-color: rgb(232, 221, 243);
+}
+
+.tabela{
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+  padding: 100px;
+  background-color: rgb(232, 221, 243);
+}
+
+
+
+table{
+  width: 100px;
+  border-collapse: collapse;
+}
+
+.tabelaPerfil{
+  position: relative;
+  right: 25%;
+  top: 45%;
+}
+
+td,th {
+  border: 1px solid rgb(73, 48, 107);
+  padding: 8px;
+  text-align: left;
+  color: black
+}
+
+
+tr:hover {background-color: rgb(169, 139, 203);}
+
+th {
+  padding-top: 12px;
+  padding-bottom: 12px;
+  text-align: center;
+  background-color: rgb(73, 48, 107);
+  color: white;
+}
+
+
+#tabelanome{
+  text-align: center;
+}
+
+#about{
+  position: absolute;
+  top: 100px;
+  left: 2%;
+  padding: 10px;
+  font-family: "Fredoka", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+  font-size: 40px;
+  color: rgb(118, 84, 154);
+}
+
+#aboutInfo{
+  position: absolute;
+  top: 200px;
+  left: 2%;
+  padding: 10px;
+  border-radius: 30px;
+  font-family: "Fredoka", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+  font-size: 25px;
+  color: rgb(118, 84, 154);
+}
+.about{
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  height: 100vh;
+  background-color: rgb(232, 221, 243);
+}
+
+.eu{
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  align-items: flex-start;
+  margin: 50px;
+}
+
+.aboutEsquerda{
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  align-items: center;
+  height: 100vh;
+  margin: 50px;
+}
+
+.aboutDireita{
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  align-items: center;
+  height: 100vh;
+  background-color: rgb(118, 84, 154);
+}
+
+#htmlIcon{
+  position: relative;
+  width: 100px;
+  right: 250px;
+  top: 700px;
+  filter: saturate(30) brightness(1);
+  transition: filter 0.3s ease;
+  cursor: pointer;
+}
+
+#cssIcon{
+  position: relative;
+  width: 100px;
+  right: 100px;
+  top: 600px;
+  filter: saturate(30) brightness(1);
+  transition: filter 0.3s ease;
+  cursor: pointer;
+}
+
+#jsIcon{
+  position: relative;
+  width: 100px;
+  left: 50px;
+  top: 500px;
+  filter: saturate(30) brightness(1);
+  transition: filter 0.3s ease;
+  cursor: pointer;
+}
+
+#tituloAbout{
+  font-family: "Fredoka", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+  font-size: 35px;
+  color: rgb(232, 221, 243);
+  text-align: center;
+  top: 160px;
+  position: relative;
+}
+
+#infoAbout{
+  font-family: "Fredoka", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+  font-size: 25px;
+  color: rgb(232, 221, 243);
+  text-align: center;
+  top: 170px;
+  position: relative;
+}
+
+#htmlIcon.iconeBrilho {
+    filter: saturate(60);
+}
+
+#cssIcon.iconeBrilho {
+    filter: saturate(60);
+}
+
+#jsIcon.iconeBrilho {
+    filter: saturate(60);
+}
+
+#tituloEu{
+  font-family: "Fredoka", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+  font-size: 35px;
+  color: rgb(73, 48, 107);
+  position: relative;
+}
+#textoEu{
+  font-family: "Fredoka", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+  font-size: 25px;
+  color: rgb(73, 48, 107);
+  position: relative;
+}
+.criar{
+  display: flex;
+  position: relative;
+  text-decoration: none;
+  font-family: "Fredoka", sans-serif;
+  background-color: rgb(169, 139, 203);
+  height: 30px;
+  width: 200px;
+  left: 100px;
+  border: 2px;
+}
+
+.criar:hover{
+  font-family: "Fredoka", sans-serif;
+  background-color: rgb(118, 84, 154);
+  height: 30px;
+  width: 200px;
+  border: 2px;
+}
+
+.botaoEditar, .botaoExcluir{
+    padding: 5px 10px;
+    font-size: 13px;
+    border-radius: 6px;
+    border: none;
+    background-color: rgb(73, 48, 107);
+    color: white;
+    text-decoration: none;
+    font-family: 'Nunito', sans-serif;
+    cursor: pointer;
+    display: inline-block;
+    transition: 0.2s;
+
+}

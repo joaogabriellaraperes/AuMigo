@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adote</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+    <script src="js/script.js" defer></script>
+</head>
+
+
+<body>
+
+    <div class="contentform">
+        <div class="menu">
+            <ul>
+                <li><a class="home" href="index.php">Inicio</a></li>
+                <li style="float: right;"><a class = "sobre" href="about.php">Sobre</a></li>
+                <li style="float: right;"><a class = "login" href="login.html">Login</a></li>
+            </ul>
+        </div>
+        <div class = "teste">
+
+            <div class = "formesquerda">
+
+            </div>
+
+            <form class="formdireita" id="formulario" method="post" action="php/login.php">
+                <div class = "grupoinput">
+                    <span class = "tag"><label for="formEmail">Seu Email</label></span>
+                    <input type="email" name="formEmail" id="formEmail" placeholder="Ex:AuMigo@gmail.com..." required>
+                </div>
+                <div class = "grupoinput">
+                    <span class = "tag"><label for="formSenha">Sua Senha</label></span>
+                    <input type="password" name="formSenha" id="formSenha" placeholder="" required>
+                </div>
+                <div class="grupoinput">
+                    <input type="submit" id="formEnviar" value="Login">
+                </div>
+                <div class="grupoinput">
+                    <a class="criar" href="cadastro.php" ><input type="button" id="formCriar" value="Criar conta"></a>
+                </div>
+            </form>
+
+        </div>
+    </div>
+<script>
+    const params = new URLSearchParams(window.location.search);
+    const campoSenha = document.getElementById("formSenha");
+
+    if (params.get("erro") === "1") {
+        campoSenha.setCustomValidity("Email ou senha incorretos");
+        campoSenha.reportValidity();
+    }
+
+    campoSenha.addEventListener("input", function () {
+        campoSenha.setCustomValidity("");
+    });
+</script>
+</body>
+</html>
