@@ -1,0 +1,189 @@
+
+.content {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.dogEsquerda{
+  width: 100%;
+  position: relative;
+  max-width: 1200px;
+  aspect-ratio: 1 / 1;
+  margin: 0 auto;
+  container-type: inline-size;
+  min-width: 0;
+}
+
+.dogEsquerda2 {
+    width: 100%;
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+    container-type: inline-size;
+    min-width: 0;
+}
+
+.dogDireita{
+    position: relative;
+    width: 100%;
+    max-width: 1200px;
+    aspect-ratio: 1 / 1;
+    margin: 0 auto;
+    container-type: inline-size;
+    min-width: 0;
+}
+
+.dogDireita2{
+    position: relative;
+    width: 100%;
+    max-width: 1200px;
+    aspect-ratio: 1 / 1;
+    margin: 0 auto;
+    container-type: inline-size;
+    min-width: 0;
+}
+
+.dogs{
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    width: 100%;
+}
+
+#slogan1{
+    position: absolute;
+    top: 15%;
+    left: 5%;
+    border-radius: 30px;
+    font-family: "Fredoka", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 7cqw;
+    color: rgb(118, 84, 154);
+    margin: 0;
+    padding: 0;
+    white-space: nowrap;
+}
+
+#slogan2{
+    position: absolute;
+    top: 26%;
+    left: 10%;
+    border-radius: 30px;
+    font-family: "Fredoka", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 7cqw;
+    color: rgb(118, 84, 154);
+    margin: 0;
+    padding: 0;
+    white-space: nowrap;
+}
+
+#textinho{
+    position: absolute;
+    bottom: 46%;
+    left: 11%;
+    border-radius: 30px;
+    font-family: "Fredoka", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+    font-size: 4cqw;
+    color: rgb(118, 84, 154);
+    margin: 0;
+    padding: 0;
+}
+
+.adote{
+  font-family: "Fredoka", sans-serif;
+  font-size: 3cqw;
+  position: absolute;
+  color: rgb(232, 221, 243);
+  text-decoration: none;
+  bottom: 35%;
+  left: 10%;
+  background-color: rgba(73, 48, 107);
+  padding: 2cqw;
+  border-radius:50px;
+  text-align: center;
+  min-width: 0;
+}
+
+.adote:hover{
+  background-color: rgb(118, 84, 154);
+  padding: 3cqw;
+}
+
+#nomesite{
+    position: absolute;
+    top: 15%;
+    left: 20%;
+    font-family: "Fredoka", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16cqw;
+    color: rgb(118, 84, 154);
+    letter-spacing: 8px;
+    margin: 0;
+    padding: 0;
+    white-space: nowrap;
+}
+
+#cachorros{
+    width: 85cqw;
+    bottom: 12%;
+    right: 5%;
+    position: absolute;
+    height: auto;
+    z-index: 1;
+}
+
+@media (max-width: 768px) {
+    .dogs {
+        grid-template-columns: 1fr;
+    }
+
+    .dogDireita {
+        order: -1;
+    }
+}
+
+.icon {
+    display: inline-flex;
+    width: 100%;
+    position: relative;
+    max-width: 1200px;
+    min-width: 0px;
+    margin: 10% 0;
+    gap: 10cqw;
+    justify-content: center;
+}
+
+.icon i {
+    font-size: 10cqw;
+    color: rgb(118, 84, 154);
+}
+
+.iconTexto{
+    position: relative;
+    font-size: 3cqw;
+    margin: 3% 0 0;
+    font-family: "Fredoka", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    white-space: nowrap;
+}
+
+.texto{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    max-width: 200px;
+    min-width: 100px;
+}
+
+
+
+

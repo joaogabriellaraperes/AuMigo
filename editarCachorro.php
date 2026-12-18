@@ -2,7 +2,7 @@
 session_start();
 
 if (!isset($_SESSION["id"])) {
-    header("Location: ../index.php");
+    header("Location: index.php");
     exit;
 }
 
@@ -13,7 +13,7 @@ if (!isset($_GET["id"]) || !is_numeric($_GET["id"])) {
 
 
 
-require 'conexaoBD.php';
+require 'php/conexaoBD.php';
 
 $idUsuario = $_SESSION["id"];
 $idDog = $_GET["id"];
@@ -40,7 +40,8 @@ if (!$dog) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AuMigo</title>
-    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <link rel="stylesheet" href="css/form.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
@@ -51,7 +52,7 @@ if (!$dog) {
     <div class="menu">
         <ul>
             <li><a class="home" href="../index.php">Inicio</a></li>
-            <li style="float: right;"><a class = "sobre" href="../about.php">Sobre</a></li>
+            <li style="float: right;"><a class = "sobre" href="about.php">Sobre</a></li>
             <?php
 
             if (isset($_SESSION["id"])) {
@@ -74,7 +75,7 @@ if (!$dog) {
 
             </div>
 
-            <form class="formdireita" id="formulario" method="post" action="atualizarCachorro.php">
+            <form class="formdireita" id="formulario" method="post" action="php/atualizarCachorro.php">
                 <input type="hidden" name="id" value="<?php echo $dog['cachorros_id']; ?>">
                 <div class = "grupoinput">
                     <span class = "tag"><label for="formNomedog" >Nome Do Cachorro</label></span>

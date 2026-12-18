@@ -7,7 +7,7 @@ if (!isset($_SESSION["id"])) {
 }
 
 if ($_SERVER["REQUEST_METHOD"] != "POST" || !isset($_POST["id"]) || !is_numeric($_POST["id"])) {
-    header("Location: perfil.php");
+    header("Location: ../perfil.php");
     exit;
 }
 
@@ -22,6 +22,6 @@ $stmt = $conn->prepare($sql);
 $stmt->bind_param("ii", $idDog, $idUsuario);
 $stmt->execute();
 
-header("Location: perfil.php");
+header("Location: ../perfil.php");
 exit;
 ?>

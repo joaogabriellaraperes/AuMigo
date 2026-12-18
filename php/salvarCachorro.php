@@ -27,7 +27,7 @@ $stmt = $conn->prepare($sql);
 $stmt->bind_param("ssissi", $nomeDog, $raca, $idadeDog, $porte, $sexo, $usuario_id);
 
 if ($stmt->execute()) {
-    header("Location: listarCachorro.php");
+    header("Location: ../listarCachorro.php");
     exit;
 } else {
     echo "Erro ao cadastrar cachorro.";

@@ -11,7 +11,7 @@
     if (valor.length > 0) {
       valor = "(" + valor;
     }
-    if (valor.length > 3) {
+    if (valor.length > 2) {
       valor = valor.slice(0, 3) + ") " + valor.slice(3);
     }
     if (valor.length > 9) {
@@ -37,10 +37,10 @@
     }
 
     if (valor.length > 3) {
-      valor = valor.slice(0, 3) + "-" + valor.slice(3);
+      valor = valor.slice(0, 3) + "." + valor.slice(3);
     }
     if (valor.length > 7) {
-      valor = valor.slice(0, 7) + "-" + valor.slice(7);
+      valor = valor.slice(0, 7) + "." + valor.slice(7);
     }
     if (valor.length > 11) {
       valor = valor.slice(0, 11) + "-" + valor.slice(11);

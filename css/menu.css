@@ -1,0 +1,36 @@
+body{
+  margin: 0;
+  background-color: rgb(232, 221, 243);
+}
+
+
+ul {
+  list-style-type: none;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  background-color:rgb(169, 139, 203);
+}
+
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: rgb(118, 84, 154);
+}
+
+.menu{
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}

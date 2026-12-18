@@ -3,11 +3,11 @@
 session_start();
 
 if (!isset($_SESSION["id"])) {
-    header("Location: ../index.php");
+    header("Location: index.php");
     exit;
 }
 
-require 'conexaoBD.php';
+require 'php/conexaoBD.php';
 
 $id = $_SESSION["id"];
 
@@ -37,7 +37,9 @@ $resultadoDog = $stmtDog->get_result();
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AuMigo</title>
-    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/perfil.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
@@ -46,9 +48,9 @@ $resultadoDog = $stmtDog->get_result();
 <body>
     <div class="menu">
         <ul>
-            <li><a class="home" href="../index.php">Inicio</a></li>
-            <li style="float: right;"><a class = "sobre" href="../about.php">Sobre</a></li>
-            <li style="float: right;"><a class = "login" href="logout.php">Sair</a></li>
+            <li><a class="home" href="index.php">Inicio</a></li>
+            <li style="float: right;"><a class = "sobre" href="about.php">Sobre</a></li>
+            <li style="float: right;"><a class = "login" href="php/logout.php">Sair</a></li>
         </ul>
     </div>
 
@@ -79,7 +81,7 @@ $resultadoDog = $stmtDog->get_result();
                 </tr>
                 <tr>
                     <td><a class="botaoEditar" href="editarCachorro.php?id=<?php echo $dog['cachorros_id']; ?>">Editar</a></td>
-                    <td><form class="botaoExcluir" action="excluirCachorro.php" method="POST" style="display: inline;" onsubmit="return confirm('Tem certeza que deseja excluir este cachorro?');">
+                    <td><form class="botaoExcluir" action="php/excluirCachorro.php" method="POST" style="display: inline;" onsubmit="return confirm('Tem certeza que deseja excluir este cachorro?');">
                     <input type="hidden" name="id" value="<?php echo $dog['cachorros_id']; ?>">
                     <button class="botaoExcluir" type="submit">Excluir</button></td>
                 </form>
@@ -91,8 +93,8 @@ $resultadoDog = $stmtDog->get_result();
             </div>
             <div class = "dogDireita">
                 <h1 id="nomeDoar">Doar</h1>
-                <img id="cachorrosPerfil" src="../img/perfilDog.png">
-                <a class = "adotePerfil" href="../cadastroDog.php">Doar um AuMigo</a>
+                <img id="cachorrosPerfil" src="img/perfilDog.png">
+                <a class = "adotePerfil" href="cadastroDog.php">Doar um AuMigo</a>
             </div>
         </div>
     </div>

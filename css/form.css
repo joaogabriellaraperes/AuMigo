@@ -1,0 +1,177 @@
+.contentform{
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.teste{
+  display: grid;
+  grid-template-columns: 3fr 6fr;
+  height: 100vh;
+  background-color: rgb(232, 221, 243);
+}
+
+.formesquerda{
+  background-color: rgb(118, 84, 154);
+}
+
+.formdireita{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    align-items: center;
+    width: 100%;
+    min-width: 0;
+}
+
+.login{
+    flex-direction: column;
+    display: flex;
+    width: 100%;
+    position: relative;
+    max-width: 400px;
+    min-width: 0px;
+    row-gap: 50px;
+    margin: 15% 0;
+}
+
+.grupoinput{
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+    min-width: 0px;
+}
+
+.tag{
+  font-family: "Fredoka", sans-serif;
+}
+
+#formEnviar{
+  font-family: "Fredoka", sans-serif;
+  background-color: rgb(169, 139, 203);
+  height: 30px;
+  width: 100%;
+  border: 2px;
+}
+
+#formEnviar:hover{
+  font-family: "Fredoka", sans-serif;
+  background-color: rgb(118, 84, 154);
+  height: 30px;
+  width: 100%;
+  border: 2px;
+  cursor: pointer;
+}
+
+#formNome, #formTel, #formCPF, #formEmail, #formSenha, #formIdade, #formRaca, #formNomedog, select{
+    font-family: "Fredoka", sans-serif;
+    background-color: rgb(169, 139, 203);
+    height: 30px;
+    width: 100%;
+    min-width: 0;
+    border: 2px;
+}
+
+#formCriar{
+  font-family: "Fredoka", sans-serif;
+  background-color: rgb(169, 139, 203);
+  height: 30px;
+  width: 100%;
+  border: 2px;
+}
+
+#formCriar:hover{
+  font-family: "Fredoka", sans-serif;
+  background-color: rgb(118, 84, 154);
+  height: 30px;
+  width: 400px;
+  border: 2px;
+  cursor: pointer;
+}
+
+.criar{
+  display: flex;
+  position: relative;
+  text-decoration: none;
+  font-family: "Fredoka", sans-serif;
+  background-color: rgb(169, 139, 203);
+  height: 30px;
+  width: 100%;
+  max-width: 200px;
+  min-width: 0;
+  left: 25%;
+  border: 2px;
+}
+
+.criar:hover{
+  font-family: "Fredoka", sans-serif;
+  background-color: rgb(118, 84, 154);
+  height: 30px;
+  width: 200px;
+  border: 2px;
+}
+
+.tabela{
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+  padding: 100px;
+  background-color: rgb(232, 221, 243);
+}
+
+.tabelaPerfil{
+  position: relative;
+  right: 25%;
+  top: 45%;
+}
+
+table{
+  width: 100px;
+  border-collapse: collapse;
+}
+
+td,th {
+  border: 1px solid rgb(73, 48, 107);
+  padding: 8px;
+  text-align: left;
+  color: black
+}
+
+tr:hover {background-color: rgb(169, 139, 203);}
+
+th {
+  padding-top: 12px;
+  padding-bottom: 12px;
+  text-align: center;
+  background-color: rgb(73, 48, 107);
+  color: white;
+}
+
+.botaoEditar, .botaoExcluir{
+    padding: 5px 10px;
+    font-size: 13px;
+    border-radius: 6px;
+    border: none;
+    background-color: rgb(73, 48, 107);
+    color: white;
+    text-decoration: none;
+    font-family: 'Nunito', sans-serif;
+    cursor: pointer;
+    display: inline-block;
+    transition: 0.2s;
+}
+
+@media (max-width: 768px) {
+    .teste {
+        grid-template-columns: 1fr;
+    }
+
+    .formesquerda {
+        display: none;
+    }
+
+    .login{
+      max-width: 250px;
+      row-gap: 40px;
+    }
+}

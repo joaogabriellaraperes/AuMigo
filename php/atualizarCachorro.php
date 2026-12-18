@@ -25,6 +25,6 @@ $stmt->bind_param("ssissii", $nome, $raca, $idade, $porte, $sexo, $idDog, $idUsu
 
 $stmt->execute();
 
-header("Location: perfil.php");
+header("Location: ../perfil.php");
 exit;
 ?>

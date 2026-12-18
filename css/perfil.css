@@ -1,0 +1,100 @@
+#perfil{
+  position: absolute;
+  top: 10%;
+  left: 15%;
+  padding: 10px;
+  border-radius: 30px;
+  font-family: "Fredoka", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 80px;
+  color: rgb(118, 84, 154);
+}
+
+#nomePerfil{
+  position: absolute;
+  bottom: 60%;
+  left: 15%;
+  padding: 10px;
+  border-radius: 30px;
+  font-family: "Fredoka", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 30px;
+  color: rgb(118, 84, 154);
+}
+
+.tabelaPerfil{
+  position: relative;
+  right: 25%;
+  top: 45%;
+}
+
+table{
+  width: 100px;
+  border-collapse: collapse;
+}
+
+td,th {
+  border: 1px solid rgb(73, 48, 107);
+  padding: 8px;
+  text-align: left;
+  color: black
+}
+
+tr:hover {background-color: rgb(169, 139, 203);}
+
+th {
+  padding-top: 12px;
+  padding-bottom: 12px;
+  text-align: center;
+  background-color: rgb(73, 48, 107);
+  color: white;
+}
+
+.botaoEditar, .botaoExcluir{
+    padding: 5px 10px;
+    font-size: 13px;
+    border-radius: 6px;
+    border: none;
+    background-color: rgb(73, 48, 107);
+    color: white;
+    text-decoration: none;
+    font-family: 'Nunito', sans-serif;
+    cursor: pointer;
+    display: inline-block;
+    transition: 0.2s;
+}
+
+#nomeDoar{
+  position: relative;
+  bottom: 2%;
+  border-radius: 30px;
+  font-family: "Fredoka", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 150px;
+  color: rgb(118, 84, 154);;
+  letter-spacing: 8px;
+}
+
+#cachorrosPerfil{
+  width: 650px;
+  bottom: 25%;
+  position: relative;
+}
+
+.adotePerfil{
+  font-family: "Fredoka", sans-serif;
+  font-size: 20px;
+  position: absolute;
+  color: rgb(232, 221, 243);
+  text-decoration: none;
+  bottom: 20%;
+  left: 40%;
+  background-color: rgba(73, 48, 107);
+  padding: 10px;
+  border-radius:50px;
+  width: 200px;
+  text-align: center;
+}
