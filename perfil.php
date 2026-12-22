@@ -38,12 +38,12 @@ $resultadoDog = $stmtDog->get_result();
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AuMigo</title>
     <link rel="stylesheet" href="css/menu.css">
-    <link rel="stylesheet" href="css/home.css">
     <link rel="stylesheet" href="css/perfil.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+    <script src="js/perfil.js" defer></script>
 </head>
 <body>
     <div class="menu">
@@ -55,46 +55,74 @@ $resultadoDog = $stmtDog->get_result();
     </div>
 
     <div class="content">
-        <div class="dogs">
-            <div class="dogEsquerda">
-                <h2 id = "perfil">Perfil</h2>
-                <p id="nomePerfil">Nome: <?php echo $usuario['nome']; ?></p>
-                 <?php while ($dog = $resultadoDog->fetch_assoc()) { ?>
-                <table class="tabelaPerfil">
-                <tr>
-                    <th colspan="2"><?php echo $dog['nome']; ?></th>
-                <tr>
-                    <td >Raça</td>
-                    <td ><?php echo $dog['raca'] ?></td>
-                </tr>
-                <tr>
-                    <td >Idade</td>
-                    <td ><?php echo $dog['idade'] ?></td>
-                </tr>
-                <tr>
-                    <td >Porte</td>
-                    <td ><?php echo $dog['porte']?></td>
-                </tr>
-                <tr>
-                    <td >Sexo</td>
-                    <td ><?php echo $dog['sexo'] ?></td>
-                </tr>
-                <tr>
-                    <td><a class="botaoEditar" href="editarCachorro.php?id=<?php echo $dog['cachorros_id']; ?>">Editar</a></td>
-                    <td><form class="botaoExcluir" action="php/excluirCachorro.php" method="POST" style="display: inline;" onsubmit="return confirm('Tem certeza que deseja excluir este cachorro?');">
-                    <input type="hidden" name="id" value="<?php echo $dog['cachorros_id']; ?>">
-                    <button class="botaoExcluir" type="submit">Excluir</button></td>
-                </form>
-    </td>
-</tr>
-            
-                </table>
-                <?php } ?>
+        <div class="conteinerPerfil">
+            <div class="conteinerEsquerdaPerfil">
+                <div class="fotoPerfil">
+                    <img src="img/perfilDog.png" id="fotoPerfil">
+                    <div class="nomePerfil">
+                        <h1 id="nomePerfil"><?php echo $usuario['nome']; ?></h1>
+                        <h3 id="emailPerfil"><?php echo $usuario['email']; ?></h3>
+                    </div>
+                </div>
             </div>
-            <div class = "dogDireita">
-                <h1 id="nomeDoar">Doar</h1>
-                <img id="cachorrosPerfil" src="img/perfilDog.png">
-                <a class = "adotePerfil" href="cadastroDog.php">Doar um AuMigo</a>
+            <div class = "conteinerDireitaPerfil">
+                <div class="carrosselPerfil">
+
+                    <div class="carrosselSlides">
+
+                        <div class="slide1">
+                            <img src="img/perfilDog.png" id="carrosselPerfil">
+                            <div class="slideTexto1">
+                                <h1 class="tituloSlide1">texto informativo1</h1>
+                                <p class="infoSlide1">parafrago informativo1</p>
+                            </div>
+                        </div>
+
+                        <div class="slide2">
+                                <img src="img/cachorros.png" id="carrosselPerfil">
+                                <div class="slideTexto2">
+                                    <h1>texto informativo2</h1>
+                                    <p>parafrago informativo2</p>
+                                </div>
+                            </div>
+
+                        <div class="slide3">
+                            <img src="img/perfilDog.png" id="carrosselPerfil">
+                            <div class="slideTexto3">
+                                <h1>texto informativo3</h1>
+                                <p>parafrago informativo3</p>
+                            </div>
+                        </div>
+
+                        <div class="slide4">
+                            <img src="img/cachorros.png" id="carrosselPerfil">
+                            <div class="slideTexto4">
+                                <h1>texto informativo4</h1>
+                                <p>parafrago informativo4</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                        <div class="indicadores">
+                            <button class="bolinha ativa"></button>
+                            <button class="bolinha"></button>
+                            <button class="bolinha"></button>
+                            <button class="bolinha"></button>
+                        </div>
+                <div class="testando">
+                    <?php while ($dog = $resultadoDog->fetch_assoc()) { ?>
+                    <div class="card">
+                        <img src="img/perfilDog.png" id="cachorroPerfil">
+                        <div class="container">
+                            <h4 class="nomeDog"><b><?php echo $dog['nome']; ?></b></h4>
+                            <p class="racaDog"><?php echo $dog['raca'] ?></p>
+                            <a class="botaoEditar" href="editarCachorro.php">Editar</a>
+                            <a class="botaoExcluir" href="php/excluirCachorro.php">Excluir</a>
+                        </div>
+                    </div>
+                    <?php } ?>
+                </div>
             </div>
         </div>
     </div>

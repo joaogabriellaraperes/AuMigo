@@ -5,7 +5,7 @@
   width: 100%;
 }
 
-.dogEsquerda{
+.conteinerEsquerda{
   width: 100%;
   position: relative;
   max-width: 1200px;
@@ -15,26 +15,15 @@
   min-width: 0;
 }
 
-.dogEsquerda2 {
+.conteinerMeio {
     width: 100%;
     position: relative;
     max-width: 1200px;
-    margin: 0 auto;
     container-type: inline-size;
     min-width: 0;
 }
 
-.dogDireita{
-    position: relative;
-    width: 100%;
-    max-width: 1200px;
-    aspect-ratio: 1 / 1;
-    margin: 0 auto;
-    container-type: inline-size;
-    min-width: 0;
-}
-
-.dogDireita2{
+.conteinerDireita{
     position: relative;
     width: 100%;
     max-width: 1200px;
@@ -44,10 +33,16 @@
     min-width: 0;
 }
 
-.dogs{
+.conteiner{
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     width: 100%;
+}
+
+.conteinerIcons{
+    display: flex;
+    width: 100%;
+    justify-content: center;
 }
 
 #slogan1{
@@ -138,12 +133,21 @@
     z-index: 1;
 }
 
+#cachorros2{
+    width: 85cqw;
+    top: 5%;
+    right: 5%;
+    position: absolute;
+    height: auto;
+    z-index: 1;
+}
+
 @media (max-width: 768px) {
-    .dogs {
+    .conteiner {
         grid-template-columns: 1fr;
     }
 
-    .dogDireita {
+    .conteinerDireita {
         order: -1;
     }
 }
@@ -154,8 +158,8 @@
     position: relative;
     max-width: 1200px;
     min-width: 0px;
-    margin: 10% 0;
-    gap: 10cqw;
+    gap: clamp(10px, 15vw, 300px);
+    margin: 10% 0 0;
     justify-content: center;
 }
 
@@ -181,9 +185,51 @@
     justify-content: center;
     text-align: center;
     max-width: 200px;
-    min-width: 100px;
+    min-width: 10px;
+    cursor: pointer;
+}
+
+#coracao.iconSize, #buscar.iconSize, #casa.iconSize {
+    transform: scale(1.2);
+    transition: transform 0.3s ease;
+}
+
+#coracao.iconSmall, #buscar.iconSmall, #casa.iconSmall {
+    transform: scale(0.8);
+    transition: transform 0.3s ease;
+}
+
+#coracao.iconNormal, #buscar.iconNormal, #casa.iconNormal {
+    transform: scale(1.0);
+    transition: transform 0.3s ease;
 }
 
 
+
+#tituloHome{
+    font-family: "Fredoka", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 4cqw;
+    color: rgb(118, 84, 154);
+    margin: 0% 0 5%;
+    padding: 0;
+    text-align: center;
+}
+
+#textoHome{
+    font-family: "Fredoka", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 3cqw;
+    color: rgb(118, 84, 154);
+    margin: 0;
+    padding: 0;
+}
+
+.textoHome{
+    margin: 10% 10% 0;
+    text-align: center;
+}
 
 
