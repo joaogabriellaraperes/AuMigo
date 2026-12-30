@@ -59,7 +59,7 @@
                     </div>
                     <div class = "grupoinput">
                         <span class = "tag"><label for="formCPF">Seu CPF</label></span>
-                        <input type="tel" name="formCPF" id="formCPF" placeholder="Ex:xxx-xxx-xxx-xx..." pattern="[0-9]{3}-[0-9]{3}-[0-9]{3}-[0-9]{2}" required>
+                        <input type="tel" name="formCPF" id="formCPF" placeholder="Ex:xxx-xxx-xxx-xx..." pattern="[0-9]{3}\.[0-9]{3}\.[0-9]{3}-[0-9]{2}" required>
                     </div>
                     <div class = "grupoinput">
                         <span class = "tag"><label for="formEmail">Seu Email</label></span>

@@ -11,7 +11,7 @@ if (!isset($_SESSION["id"])) {
     exit;
 }
 
-$sql = "SELECT nome, raca, idade, porte, sexo, stats FROM cachorros";
+$sql = "SELECT nome, raca, idade, porte, sexo, cachorros_id, stats FROM cachorros";
 $resultado = $conn->query($sql);
 ?>
 
@@ -23,10 +23,13 @@ $resultado = $conn->query($sql);
     <title>Adote</title>
     <link rel="stylesheet" href="css/menu.css">
     <link rel="stylesheet" href="css/form.css">
+    <link rel="stylesheet" href="css/listaDog.css">
+    <link rel="stylesheet" href="css/modal.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+    <script src="js/lista.js" defer></script>
 </head>
 <body>
     <div class="contentform">
@@ -51,31 +54,50 @@ $resultado = $conn->query($sql);
             </ul>
         </div>
 
-        <div class = "tabela">
-                <?php while ($cachorro = $resultado->fetch_assoc()) { ?>
-                <table>
-                <tr>
-                    <th colspan="2"><?php echo $cachorro['nome']; ?></th>
-                <tr>
-                    <td >Raça</td>
-                    <td ><?php echo $cachorro['raca'] ?></td>
-                </tr>
-                <tr>
-                    <td >Idade</td>
-                    <td ><?php echo $cachorro['idade'] ?></td>
-                </tr>
-                <tr>
-                    <td >Porte</td>
-                    <td ><?php echo $cachorro['porte']?></td>
-                </tr>
-                <tr>
-                    <td >Sexo</td>
-                    <td ><?php echo $cachorro['sexo'] ?></td>
-                </tr>
-            
-                </table>
-                <?php } ?>
-        </div>
+                <div class="centro">
+                    <div class="testando">
+                        <?php while ($dog = $resultado->fetch_assoc()) { ?>
+                        <div class="card">
+                            <img src="img/perfilDog.png" id="cachorroPerfil">
+                            <div class="container">
+                                <h4 class="nomeDog"><b><?php echo $dog['nome']; ?></b></h4>
+                                <p class="racaDog"><?php echo $dog['raca'] ?></p>
+                            </div>
+
+                            <div class="opcaoPerfil">
+                                <button class="abrirModal">Editar</button>
+                                <div class="fade hide"></div>
+                                <div class= "modal hide">
+                                    <div class="alterarDados">
+                                        <button class="fecharModal">fechar</button>
+
+
+                                        <form class="formdireita" id="formulario" method="post" action="php/solicitacaoDoacao.php">
+                                            <input type="hidden" name="cachorros_id" value="<?php echo $dog['cachorros_id']; ?>">
+                                            <div class = "grupoinput">
+                                                <button>confirmar</button>
+                                            </div>
+                                            <div class = "grupoinput">
+                                                <button type="button" class="fecharModal">cancelar</button>
+                                            
+                                            </div>
+                                        </form>
+
+
+
+
+
+                                    </div>
+                                </div>
+                            </div>
+
+
+
+                        </div>
+                        <?php } ?>
+                    </div>
+                </div>
+
     </div>    
 </body>
 </html>
